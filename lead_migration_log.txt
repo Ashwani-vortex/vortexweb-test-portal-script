@@ -1,0 +1,11 @@
+[2026-03-02 12:34:39] ==================================================
+[2026-03-02 12:34:39] Started checking and updating leads...
+[2026-03-02 12:34:39] Fetching batch starting at offset: 0
+[2026-03-02 12:34:40] Lead ID 626 successfully updated.
+[2026-03-02 12:34:41] Fetching batch starting at offset: 50
+[2026-03-02 12:34:42] Lead ID 702 successfully updated.
+[2026-03-02 12:34:44] Lead ID 707 successfully updated.
+[2026-03-02 12:34:45] Lead ID 710 successfully updated.
+[2026-03-02 12:34:46] Lead ID 711 successfully updated.
+[2026-03-02 12:34:47] Process Complete! Total Leads Updated: 5
+[2026-03-02 12:34:47] ==================================================
